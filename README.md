@@ -1,4 +1,4 @@
-# AI Project Portfolio
+# AI Project Portfolio - mobile webprogramming lecture final term assignments
 
 HTML, CSS, JavaScript로 만든 개인 AI 프로젝트 소개 페이지입니다. 프로젝트별 섹션, 다크 모드, 이미지 확대 기능을 포함합니다.
 
